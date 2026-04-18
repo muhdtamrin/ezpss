@@ -1,0 +1,9 @@
+1.0.1
+- import eZyPSS - skip bahan yang error
+
+2.0.0
+- auto resize multi resolution
+- import eZyPSS - auto add kelas
+
+2.0.2
+- fix load profil
